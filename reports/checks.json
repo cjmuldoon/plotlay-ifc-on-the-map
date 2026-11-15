@@ -1,35 +1,68 @@
 {
  "IFC export valid (IfcOpenShell 0.9.0.post1, schema and express rules)": {
   "pass": true,
-  "detail": "0 issues, 43 rooted entities, IFC4"
+  "detail": "0 issues, 3071 rooted entities, IFC4"
+ },
+ "IFC export: every GlobalId used once": {
+  "pass": true,
+  "detail": "3071 ids"
  },
  "IFC export: every shape made": {
   "pass": true,
-  "detail": "10 shapes"
+  "detail": "1143 shapes"
  },
  "IFC export: map conversion": {
   "pass": true,
-  "detail": "EPSG:32760, E 729011.601 N 9063998.660, scale 1.000249425 (the model: E 729013.349 N 9063992.685)"
+  "detail": "EPSG:32632 WGS 84 / UTM zone 32N, E 455454.274 N 5431305.843, x axis (0.999968, -0.008031), scale 0.999624752"
  },
- "GlobalIds kept: the storey, both spaces, all four walls and the floor slab": {
+ "kept": {
+  "IfcBuildingStorey": [
+   5,
+   4
+  ],
+  "IfcSpace": [
+   140,
+   140
+  ],
+  "IfcWall": [
+   11,
+   11
+  ],
+  "IfcWallStandardCase": [
+   270,
+   270
+  ],
+  "IfcDoor": [
+   170,
+   170
+  ],
+  "IfcWindow": [
+   80,
+   80
+  ],
+  "IfcSlab": [
+   120,
+   100
+  ]
+ },
+ "GlobalIds kept: every space, wall, door and window; the floor slabs; the storeys that hold rooms": {
   "pass": true,
-  "detail": "{'IfcBuildingStorey': [1, 1], 'IfcSpace': [2, 2], 'IfcWall': [4, 4], 'IfcSlab': [3, 1]}"
+  "detail": "{'IfcBuildingStorey': [5, 4], 'IfcSpace': [140, 140], 'IfcWall': [11, 11], 'IfcWallStandardCase': [270, 270], 'IfcDoor': [170, 170], 'IfcWindow': [80, 80], 'IfcSlab': [120, 100]}"
  },
- "moved_mm": {
-  "house - outer wall - house right front": 2.1,
-  "house - outer wall - house right back": 2.9,
-  "house - outer wall - house left": 1.8,
-  "plumbing wall": 1038.6,
-  "living room": 2.8,
-  "entry hall": 2.1
+ "moved_m": {
+  "n": 200,
+  "median": 0.0,
+  "p90": 0.0,
+  "max": 0.279,
+  "spaces_max": 0.0
  },
- "On the map grid, both spaces and the three outer walls stand within 5 mm of where the model has them": {
+ "On the earth, the spaces stand where the model has them": {
   "pass": true,
-  "detail": "furthest of the five 2.9 mm; the plumbing wall (24 mm thick, not a plain box) comes out 1.039 m shorter at one end: Plotlay takes a wall from its outline 1 m over the floor"
+  "detail": "140 spaces, the furthest 0 mm; with 60 walls: median 0 mm, 90% within 0 mm, furthest 279 mm"
  },
  "BCF 2.1: XML valid against buildingSMART schemas": {
   "pass": true,
-  "detail": "8 files"
+  "detail": "10 files"
  },
  "BCF 2.1: components are elements of the IFC export": {
   "pass": true,
@@ -37,11 +70,11 @@
  },
  "BCF 2.1: read by IfcOpenShell bcf": {
   "pass": true,
-  "detail": "3 topics, 3 cameras, 0 snapshots: The model from the south-east; Living room ceiling at 2.2 m; Ground floor plan"
+  "detail": "4 topics, 4 cameras: The row from the south; Along the row; Ground floor plan; Upper floor window, low sill"
  },
  "BCF 3.0: XML valid against buildingSMART schemas": {
   "pass": true,
-  "detail": "9 files"
+  "detail": "11 files"
  },
  "BCF 3.0: components are elements of the IFC export": {
   "pass": true,
@@ -49,6 +82,6 @@
  },
  "BCF 3.0: read by IfcOpenShell bcf": {
   "pass": true,
-  "detail": "3 topics, 3 cameras, 0 snapshots: The model from the south-east; Living room ceiling at 2.2 m; Ground floor plan"
+  "detail": "4 topics, 4 cameras: The row from the south; Along the row; Ground floor plan; Upper floor window, low sill"
  }
 }

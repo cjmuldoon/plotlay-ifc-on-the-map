@@ -1,17 +1,27 @@
 Class,Type,Predefined type,External,Count,Length (m),Area (m2),Volume (m3),From,Storeys
-IfcBuildingElementProxy,geo-reference,,,1,,,0.006,shapes,No storey: 1
-IfcBuildingElementProxy,origin,,,1,,,1,shapes,No storey: 1
-IfcBuildingElementProxy,sand bedding,,,1,,,6.346,shapes,No storey: 1
-IfcChimney,house - chimney,,,1,,,,counted,00 groundfloor: 1
-IfcFurniture,house - kitchen,,,1,,,0.801,shapes,00 groundfloor: 1
-IfcRoof,house - roof,,,1,,,,counted,No storey: 1
-IfcSlab,house - groundfloor,,,1,,25.75,6.438,quantity sets,00 groundfloor: 1
-IfcSlab,house - roof - slab left,,,1,,22.4,6.72,quantity sets,No storey: 1
-IfcSlab,house - roof - slab right,,,1,,31.21,9.364,quantity sets,No storey: 1
-IfcSpace,house - entry hall,,,1,,6.08,4.459,shapes,00 groundfloor: 1
-IfcSpace,house - living room,,,1,,18.5,13.563,shapes,00 groundfloor: 1
-IfcSpatialZone,house - gross volume,,,1,,,143.556,shapes,No storey: 1
-IfcWall,house - outer wall - house left,,,1,6,21.15,4.231,quantity sets,00 groundfloor: 1
-IfcWall,house - outer wall - house right back,,,1,4.2,8.93,1.786,quantity sets,00 groundfloor: 1
-IfcWall,house - outer wall - house right front,,,1,1.8,6.35,1.269,quantity sets,00 groundfloor: 1
-IfcWall,plumbing wall,,,1,3.8,6.86,0.165,quantity sets,00 groundfloor: 1
+IfcBeam,I-SW-Eingang 100 x 150,,,10,36.485,,0.12,quantity sets,EG: 10
+IfcColumn,Stahl 269029580 D100,,,20,49.6,,0.396,quantity sets,EG: 20
+IfcDoor,IFC Doppeltür - Eine Öffnungsrichtung,,yes,60,,250.74,,quantity sets,EG: 20; 1.OG: 20; 2.OG: 20
+IfcDoor,IFC Tür - Eine Öffnunsgrichtung,,,20,,37.17,,quantity sets,KG: 20
+IfcDoor,Stocktür_1_Fl,,,80,,173.53,,quantity sets,EG: 20; 1.OG: 30; 2.OG: 30
+IfcDoor,Stocktür_1_Fl,,yes,10,,29.51,,quantity sets,EG: 10
+IfcRailing,Geländer_Vert_gerade 11,,,120,130.488,,,shapes,1.OG: 60; 2.OG: 60
+IfcSlab,Aluminium 587913947 200,ROOF,,10,,550.48,110.096,quantity sets,Dach: 10
+IfcSlab,Aluminium 587913947 98,ROOF,,10,,63.93,6.253,quantity sets,EG: 10
+IfcSlab,Stahlbeton 2784800804 120,FLOOR,,60,,121.53,14.584,quantity sets,EG: 20; 1.OG: 20; 2.OG: 20
+IfcSlab,Stahlbeton 2784800804 180,FLOOR,,30,,1454.74,261.853,quantity sets,EG: 10; 1.OG: 10; 2.OG: 10
+IfcSlab,Stahlbeton 2784800804 250,FLOOR,,10,,516.52,129.131,quantity sets,KG: 10
+IfcSpace,"Lagern, Verteilen und Verkaufen",,,10,,45.82,112.423,quantity sets,KG: 10
+IfcSpace,Sonstige Nutzungen,,,10,,295.06,723.964,quantity sets,KG: 10
+IfcSpace,Wohnen und Aufenthalt,,,120,,1480.29,3868.496,quantity sets,KG: 10; EG: 30; 1.OG: 40; 2.OG: 40
+IfcStair,,,,30,,,71.41,shapes,KG: 10; EG: 10; 1.OG: 10
+IfcVirtualElement,,,,14,,,,counted,No storey: 14
+IfcWall,Holzrahmen_Wand 11,,yes,11,9.077,21.79,0.735,shapes,EG: 11
+IfcWallStandardCase,Beton-Wärmeschutz 250,,yes,65,470.6,824.88,208.352,quantity sets,EG: 22; 1.OG: 22; 2.OG: 21
+IfcWallStandardCase,Beton-Wärmeschutz 250,,,1,6.76,16.81,4.259,quantity sets,2.OG: 1
+IfcWallStandardCase,Gips 275646950 100,,,70,187.176,395,39.544,quantity sets,KG: 10; EG: 20; 1.OG: 20; 2.OG: 20
+IfcWallStandardCase,Kalksandstein 268899148 175,,,30,196.558,375.44,67.193,quantity sets,EG: 10; 1.OG: 10; 2.OG: 10
+IfcWallStandardCase,Kalksandstein 268899148 200,,,28,192.43,451.27,91.287,quantity sets,KG: 10; 2.OG: 18
+IfcWallStandardCase,Kalksandstein 268899148 200,,yes,36,243.36,616.1,124.332,quantity sets,EG: 18; 1.OG: 18
+IfcWallStandardCase,Stahlbeton 2816491304 200,,yes,40,279.7,646.42,130.95,quantity sets,KG: 40
+IfcWindow,IFC Fenster - ein Panel,,yes,80,,95.92,,quantity sets,KG: 20; EG: 20; 1.OG: 20; 2.OG: 20

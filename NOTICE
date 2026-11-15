@@ -4,20 +4,21 @@ Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
 CODE
   The notebook (python/) is licensed under the MIT licence (LICENSE).
 
-THE MODEL (model/Building-Architecture.ifc)
-  The architecture model of the "Simple-Scene" sample, IFC 4.0.2.1, from
-  https://github.com/buildingSMART/Sample-Test-Files, unchanged. (C) buildingSMART International Ltd.
-  Licensed under the Creative Commons Attribution 4.0 International License
-  (https://creativecommons.org/licenses/by/4.0/). Downloaded 2026-11-15.
+THE MODEL (model/AC-20-Smiley-West-10-Bldg.ifc)
+  The "Smiley West" example (IFC 4, ARCHICAD 20) from the KIT IFC Examples,
+  https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples, unzipped, otherwise unchanged. The page says:
+  "These examples are made by the Institute for Applied Computer Science (IAI) at the Karlsruhe Institute of Technology (KIT), and are for unrestricted use. If you use these examples for publications, please provide the following source: Institute for Automation and Applied Informatics (IAI) / Karlsruhe Institute of Technology (KIT)"
+  Downloaded 2026-11-15.
 
-ADAPTED FROM IT (model/ifc-on-the-map.ifc, bcf/)
-  Plotlay's IFC4 and BCF exports of that model after its rooms and walls were made editable in Plotlay: storeys,
-  spaces, walls and slabs with the model's own GlobalIds, a roof and gable ends added by Plotlay, a map conversion.
-  Creative Commons Attribution 4.0 International. Credit: "Model (C) buildingSMART International, CC BY 4.0;
-  exported from Plotlay (getplotlay.com)".
+MADE FROM IT (model/ifc-on-the-map.ifc, bcf/, drawings/)
+  Plotlay's IFC4 and BCF exports of that model after its rooms, walls, doors, windows and slabs were made editable in
+  Plotlay, and drawings cut and drawn from it. Keep the model's source with them:
+  "Model: Institute for Automation and Applied Informatics (IAI) / Karlsruhe Institute of Technology (KIT);
+  exported from Plotlay (getplotlay.com)". Our part is under Creative Commons Attribution 4.0 International.
 
 OURS (ids/, reports/, visuals/)
   The IDS file, the reports and the pictures: Creative Commons Attribution 4.0 International (LICENSE-DATA).
-  Credit: "Plotlay (getplotlay.com). Model (C) buildingSMART International, CC BY 4.0."
+  Credit: "Plotlay (getplotlay.com). Model: IAI / Karlsruhe Institute of Technology (KIT)."
+  The aerial photo in the 3D pictures: Esri and its data providers. Base map: (c) OpenStreetMap contributors, ODbL.
 
 The estimate figures are indicative only. The design code result is for reference only.

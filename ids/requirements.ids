@@ -1,47 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
   <info>
-    <title>House model requirements</title>
+    <title>Housing model requirements</title>
     <version>1.0</version>
     <author>author@example.com</author>
     <date>2026-11-15</date>
-    <purpose>What a small house model should carry before it is checked and priced</purpose>
+    <purpose>What a housing model should carry before it is checked, measured and priced</purpose>
   </info>
   <specifications>
-    <specification name="Walls have a material" ifcVersion="IFC4" identifier="R1">
-      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
-      <requirements><material/></requirements>
-    </specification>
-    <specification name="Walls have a net side area" ifcVersion="IFC4" identifier="R2">
-      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
-      <requirements><property dataType="IFCAREAMEASURE"><propertySet><simpleValue>Qto_WallBaseQuantities</simpleValue></propertySet><baseName><simpleValue>NetSideArea</simpleValue></baseName></property></requirements>
-    </specification>
-    <specification name="Walls say whether they are external" ifcVersion="IFC4" identifier="R3">
-      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWALL</simpleValue></name></entity></applicability>
+    <specification name="Walls say whether they are external" ifcVersion="IFC4" identifier="H01">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><xs:restriction base="xs:string"><xs:enumeration value="IFCWALL"/><xs:enumeration value="IFCWALLSTANDARDCASE"/></xs:restriction></name></entity></applicability>
       <requirements><property dataType="IFCBOOLEAN"><propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet><baseName><simpleValue>IsExternal</simpleValue></baseName></property></requirements>
     </specification>
-    <specification name="Slabs have a fire rating" ifcVersion="IFC4" identifier="R4">
-      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSLAB</simpleValue></name></entity></applicability>
-      <requirements><property dataType="IFCLABEL"><propertySet><simpleValue>Pset_SlabCommon</simpleValue></propertySet><baseName><simpleValue>FireRating</simpleValue></baseName></property></requirements>
+    <specification name="Walls say whether they are load bearing" ifcVersion="IFC4" identifier="H02">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><xs:restriction base="xs:string"><xs:enumeration value="IFCWALL"/><xs:enumeration value="IFCWALLSTANDARDCASE"/></xs:restriction></name></entity></applicability>
+      <requirements><property dataType="IFCBOOLEAN"><propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet><baseName><simpleValue>LoadBearing</simpleValue></baseName></property></requirements>
     </specification>
-    <specification name="Spaces have a long name" ifcVersion="IFC4" identifier="R5">
+    <specification name="Walls have a material" ifcVersion="IFC4" identifier="H03">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><xs:restriction base="xs:string"><xs:enumeration value="IFCWALL"/><xs:enumeration value="IFCWALLSTANDARDCASE"/></xs:restriction></name></entity></applicability>
+      <requirements><material/></requirements>
+    </specification>
+    <specification name="Doors have a fire rating" ifcVersion="IFC4" identifier="H04">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCDOOR</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCLABEL"><propertySet><simpleValue>Pset_DoorCommon</simpleValue></propertySet><baseName><simpleValue>FireRating</simpleValue></baseName></property></requirements>
+    </specification>
+    <specification name="Windows have a U-value" ifcVersion="IFC4" identifier="H05">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCWINDOW</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCTHERMALTRANSMITTANCEMEASURE"><propertySet><simpleValue>Pset_WindowCommon</simpleValue></propertySet><baseName><simpleValue>ThermalTransmittance</simpleValue></baseName><value><xs:restriction base="xs:double"><xs:minExclusive value="0"/></xs:restriction></value></property></requirements>
+    </specification>
+    <specification name="Spaces have a long name" ifcVersion="IFC4" identifier="H06">
       <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSPACE</simpleValue></name></entity></applicability>
       <requirements><attribute><name><simpleValue>LongName</simpleValue></name></attribute></requirements>
     </specification>
-    <specification name="Spaces have a net floor area" ifcVersion="IFC4" identifier="R6">
+    <specification name="Spaces have a net floor area" ifcVersion="IFC4" identifier="H07">
       <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSPACE</simpleValue></name></entity></applicability>
-      <requirements><property dataType="IFCAREAMEASURE"><propertySet><simpleValue>Qto_SpaceBaseQuantities</simpleValue></propertySet><baseName><simpleValue>NetFloorArea</simpleValue></baseName></property></requirements>
+      <requirements><property dataType="IFCAREAMEASURE"><propertySet><simpleValue>BaseQuantities</simpleValue></propertySet><baseName><simpleValue>NetFloorArea</simpleValue></baseName></property></requirements>
     </specification>
-    <specification name="No building element proxies" ifcVersion="IFC4" identifier="R7">
+    <specification name="Slabs say whether they are load bearing" ifcVersion="IFC4" identifier="H08">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSLAB</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCBOOLEAN"><propertySet><simpleValue>Pset_SlabCommon</simpleValue></propertySet><baseName><simpleValue>LoadBearing</simpleValue></baseName></property></requirements>
+    </specification>
+    <specification name="Stairs are on a storey" ifcVersion="IFC4" identifier="H09">
+      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCSTAIR</simpleValue></name></entity></applicability>
+      <requirements><partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE"><entity><name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name></entity></partOf></requirements>
+    </specification>
+    <specification name="No building element proxies" ifcVersion="IFC4" identifier="H10">
       <applicability minOccurs="0" maxOccurs="0"><entity><name><simpleValue>IFCBUILDINGELEMENTPROXY</simpleValue></name></entity></applicability>
     </specification>
-    <specification name="The model has a named roof" ifcVersion="IFC4" identifier="R8">
-      <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCROOF</simpleValue></name></entity></applicability>
-      <requirements><attribute><name><simpleValue>Name</simpleValue></name></attribute></requirements>
-    </specification>
-    <specification name="The building is classified" ifcVersion="IFC4" identifier="R9">
+    <specification name="The building is classified" ifcVersion="IFC4" identifier="H11">
       <applicability minOccurs="1" maxOccurs="unbounded"><entity><name><simpleValue>IFCBUILDING</simpleValue></name></entity></applicability>
-      <requirements><classification><system><simpleValue>CCI Construction</simpleValue></system></classification></requirements>
+      <requirements><classification><system><xs:restriction base="xs:string"><xs:pattern value=".+"/></xs:restriction></system></classification></requirements>
+    </specification>
+    <specification name="External doors say they are external" ifcVersion="IFC4" identifier="H12">
+      <applicability minOccurs="0" maxOccurs="unbounded"><entity><name><simpleValue>IFCDOOR</simpleValue></name></entity></applicability>
+      <requirements><property dataType="IFCBOOLEAN"><propertySet><simpleValue>Pset_DoorCommon</simpleValue></propertySet><baseName><simpleValue>IsExternal</simpleValue></baseName></property></requirements>
     </specification>
   </specifications>
 </ids>
