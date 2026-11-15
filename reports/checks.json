@@ -1,0 +1,54 @@
+{
+ "IFC export valid (IfcOpenShell 0.9.0.post1, schema and express rules)": {
+  "pass": true,
+  "detail": "0 issues, 43 rooted entities, IFC4"
+ },
+ "IFC export: every shape made": {
+  "pass": true,
+  "detail": "10 shapes"
+ },
+ "IFC export: map conversion": {
+  "pass": true,
+  "detail": "EPSG:32760, E 729011.601 N 9063998.660, scale 1.000249425 (the model: E 729013.349 N 9063992.685)"
+ },
+ "GlobalIds kept: the storey, both spaces, all four walls and the floor slab": {
+  "pass": true,
+  "detail": "{'IfcBuildingStorey': [1, 1], 'IfcSpace': [2, 2], 'IfcWall': [4, 4], 'IfcSlab': [3, 1]}"
+ },
+ "moved_mm": {
+  "house - outer wall - house right front": 2.1,
+  "house - outer wall - house right back": 2.9,
+  "house - outer wall - house left": 1.8,
+  "plumbing wall": 1038.6,
+  "living room": 2.8,
+  "entry hall": 2.1
+ },
+ "On the map grid, both spaces and the three outer walls stand within 5 mm of where the model has them": {
+  "pass": true,
+  "detail": "furthest of the five 2.9 mm; the plumbing wall (24 mm thick, not a plain box) comes out 1.039 m shorter at one end: Plotlay takes a wall from its outline 1 m over the floor"
+ },
+ "BCF 2.1: XML valid against buildingSMART schemas": {
+  "pass": true,
+  "detail": "8 files"
+ },
+ "BCF 2.1: components are elements of the IFC export": {
+  "pass": true,
+  "detail": "1 GlobalIds"
+ },
+ "BCF 2.1: read by IfcOpenShell bcf": {
+  "pass": true,
+  "detail": "3 topics, 3 cameras, 0 snapshots: The model from the south-east; Living room ceiling at 2.2 m; Ground floor plan"
+ },
+ "BCF 3.0: XML valid against buildingSMART schemas": {
+  "pass": true,
+  "detail": "9 files"
+ },
+ "BCF 3.0: components are elements of the IFC export": {
+  "pass": true,
+  "detail": "1 GlobalIds"
+ },
+ "BCF 3.0: read by IfcOpenShell bcf": {
+  "pass": true,
+  "detail": "3 topics, 3 cameras, 0 snapshots: The model from the south-east; Living room ceiling at 2.2 m; Ground floor plan"
+ }
+}

@@ -1,0 +1,17 @@
+Class,Type,Predefined type,External,Count,Length (m),Area (m2),Volume (m3),From,Storeys
+IfcBuildingElementProxy,geo-reference,,,1,,,0.006,shapes,No storey: 1
+IfcBuildingElementProxy,origin,,,1,,,1,shapes,No storey: 1
+IfcBuildingElementProxy,sand bedding,,,1,,,6.346,shapes,No storey: 1
+IfcChimney,house - chimney,,,1,,,,counted,00 groundfloor: 1
+IfcFurniture,house - kitchen,,,1,,,0.801,shapes,00 groundfloor: 1
+IfcRoof,house - roof,,,1,,,,counted,No storey: 1
+IfcSlab,house - groundfloor,,,1,,25.75,6.438,quantity sets,00 groundfloor: 1
+IfcSlab,house - roof - slab left,,,1,,22.4,6.72,quantity sets,No storey: 1
+IfcSlab,house - roof - slab right,,,1,,31.21,9.364,quantity sets,No storey: 1
+IfcSpace,house - entry hall,,,1,,6.08,4.459,shapes,00 groundfloor: 1
+IfcSpace,house - living room,,,1,,18.5,13.563,shapes,00 groundfloor: 1
+IfcSpatialZone,house - gross volume,,,1,,,143.556,shapes,No storey: 1
+IfcWall,house - outer wall - house left,,,1,6,21.15,4.231,quantity sets,00 groundfloor: 1
+IfcWall,house - outer wall - house right back,,,1,4.2,8.93,1.786,quantity sets,00 groundfloor: 1
+IfcWall,house - outer wall - house right front,,,1,1.8,6.35,1.269,quantity sets,00 groundfloor: 1
+IfcWall,plumbing wall,,,1,3.8,6.86,0.165,quantity sets,00 groundfloor: 1

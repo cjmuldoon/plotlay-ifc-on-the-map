@@ -1,0 +1,25 @@
+Specification,Status,Applies to,Requires,Element,Class,Storey,GlobalId,Result,Why
+Walls have a material,pass,IfcWall,material,house - outer wall - house right front,IfcWall,00 groundfloor,1AQAupaRP1txwK1AGiN61V,pass,
+Walls have a material,pass,IfcWall,material,house - outer wall - house right back,IfcWall,00 groundfloor,3wdauVJT5Fx9drrREiDqA$,pass,
+Walls have a material,pass,IfcWall,material,house - outer wall - house left,IfcWall,00 groundfloor,0OfZwWc8j9QP5uX8xPTxDH,pass,
+Walls have a material,pass,IfcWall,material,plumbing wall,IfcWall,00 groundfloor,0Q5LjisRjDwhFSOc_WQjlF,pass,
+Walls have a net side area,pass,IfcWall,Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE),house - outer wall - house right front,IfcWall,00 groundfloor,1AQAupaRP1txwK1AGiN61V,pass,
+Walls have a net side area,pass,IfcWall,Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE),house - outer wall - house right back,IfcWall,00 groundfloor,3wdauVJT5Fx9drrREiDqA$,pass,
+Walls have a net side area,pass,IfcWall,Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE),house - outer wall - house left,IfcWall,00 groundfloor,0OfZwWc8j9QP5uX8xPTxDH,pass,
+Walls have a net side area,pass,IfcWall,Qto_WallBaseQuantities.NetSideArea (IFCAREAMEASURE),plumbing wall,IfcWall,00 groundfloor,0Q5LjisRjDwhFSOc_WQjlF,pass,
+Walls say whether they are external,fail,IfcWall,Pset_WallCommon.IsExternal (IFCBOOLEAN),house - outer wall - house right front,IfcWall,00 groundfloor,1AQAupaRP1txwK1AGiN61V,fail,has no Pset_WallCommon
+Walls say whether they are external,fail,IfcWall,Pset_WallCommon.IsExternal (IFCBOOLEAN),house - outer wall - house right back,IfcWall,00 groundfloor,3wdauVJT5Fx9drrREiDqA$,fail,has no Pset_WallCommon
+Walls say whether they are external,fail,IfcWall,Pset_WallCommon.IsExternal (IFCBOOLEAN),house - outer wall - house left,IfcWall,00 groundfloor,0OfZwWc8j9QP5uX8xPTxDH,fail,has no Pset_WallCommon
+Walls say whether they are external,fail,IfcWall,Pset_WallCommon.IsExternal (IFCBOOLEAN),plumbing wall,IfcWall,00 groundfloor,0Q5LjisRjDwhFSOc_WQjlF,fail,has no Pset_WallCommon
+Slabs have a fire rating,fail,IfcSlab,Pset_SlabCommon.FireRating (IFCLABEL),house - roof - slab left,IfcSlab,,0ZTBBPo6f6bxqV2K7Oelrq,fail,has no Pset_SlabCommon
+Slabs have a fire rating,fail,IfcSlab,Pset_SlabCommon.FireRating (IFCLABEL),house - roof - slab right,IfcSlab,,12UVOn4wvAJPMUExKdZLb8,fail,has no Pset_SlabCommon
+Slabs have a fire rating,fail,IfcSlab,Pset_SlabCommon.FireRating (IFCLABEL),floor,IfcSlab,00 groundfloor,3zR0BOEcLADRKln4HYporH,pass,
+Spaces have a long name,pass,IfcSpace,LongName,living room,IfcSpace,00 groundfloor,0xY$LvXaDEswJDk_VU74C_,pass,
+Spaces have a long name,pass,IfcSpace,LongName,entry hall,IfcSpace,00 groundfloor,18QhMtUIXBvQktPHXXxs7H,pass,
+Spaces have a net floor area,fail,IfcSpace,Qto_SpaceBaseQuantities.NetFloorArea (IFCAREAMEASURE),living room,IfcSpace,00 groundfloor,0xY$LvXaDEswJDk_VU74C_,fail,has no Qto_SpaceBaseQuantities
+Spaces have a net floor area,fail,IfcSpace,Qto_SpaceBaseQuantities.NetFloorArea (IFCAREAMEASURE),entry hall,IfcSpace,00 groundfloor,18QhMtUIXBvQktPHXXxs7H,fail,has no Qto_SpaceBaseQuantities
+No building element proxies,fail,IfcBuildingElementProxy,,sand bedding,IfcBuildingElementProxy,,3_4VN63S96DfWiJjgG8j1C,fail,should not be in the model
+No building element proxies,fail,IfcBuildingElementProxy,,origin,IfcBuildingElementProxy,,2F44QMqSH3TOkM$SZoqCBe,fail,should not be in the model
+No building element proxies,fail,IfcBuildingElementProxy,,geo-reference,IfcBuildingElementProxy,,3Fit2Fad92zf2f6aWdJtF5,fail,should not be in the model
+The model has a named roof,pass,IfcRoof,Name,house - roof,IfcRoof,,2iPwJwpPDCSgMheXwk9cBT,pass,
+The building is classified,pass,IfcBuilding,classification in CCI Construction,Single-family house,IfcBuilding,,0c$N1CTon2BB2Sp89385G8,pass,

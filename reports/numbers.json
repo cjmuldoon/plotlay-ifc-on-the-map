@@ -1,0 +1,411 @@
+{
+ "date": "2026-11-15",
+ "source": {
+  "file": "Building-Architecture.ifc",
+  "bytes": 142325,
+  "repo": "https://github.com/buildingSMART/Sample-Test-Files",
+  "folder": "IFC 4.0.2.1 (IFC 4 ADD2 TC1)/Simple-Scene",
+  "licence": "CC BY 4.0",
+  "holder": "buildingSMART International Ltd."
+ },
+ "ids": {
+  "line": "House model requirements: 5 of 9 specifications pass, 4 fail (11 of 14 elements).",
+  "totals": {
+   "specifications": 9,
+   "passed": 5,
+   "failed": 4,
+   "skipped": 0,
+   "elements_checked": 14,
+   "elements_failed": 11
+  },
+  "specs": [
+   {
+    "id": "R1",
+    "name": "Walls have a material",
+    "status": "pass",
+    "applicable": 4,
+    "failed": 0
+   },
+   {
+    "id": "R2",
+    "name": "Walls have a net side area",
+    "status": "pass",
+    "applicable": 4,
+    "failed": 0
+   },
+   {
+    "id": "R3",
+    "name": "Walls say whether they are external",
+    "status": "fail",
+    "applicable": 4,
+    "failed": 4
+   },
+   {
+    "id": "R4",
+    "name": "Slabs have a fire rating",
+    "status": "fail",
+    "applicable": 3,
+    "failed": 2
+   },
+   {
+    "id": "R5",
+    "name": "Spaces have a long name",
+    "status": "pass",
+    "applicable": 2,
+    "failed": 0
+   },
+   {
+    "id": "R6",
+    "name": "Spaces have a net floor area",
+    "status": "fail",
+    "applicable": 2,
+    "failed": 2
+   },
+   {
+    "id": "R7",
+    "name": "No building element proxies",
+    "status": "fail",
+    "applicable": 3,
+    "failed": 3
+   },
+   {
+    "id": "R8",
+    "name": "The model has a named roof",
+    "status": "pass",
+    "applicable": 1,
+    "failed": 0
+   },
+   {
+    "id": "R9",
+    "name": "The building is classified",
+    "status": "pass",
+    "applicable": 1,
+    "failed": 0
+   }
+  ]
+ },
+ "quantities": {
+  "totals": {
+   "elements": 16,
+   "from_qto": 7,
+   "from_shape": 7,
+   "unmeasured": 2
+  },
+  "rows": [
+   {
+    "class": "IfcBuildingElementProxy",
+    "type": "geo-reference",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 0.006,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcBuildingElementProxy",
+    "type": "origin",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 1,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcBuildingElementProxy",
+    "type": "sand bedding",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 6.346,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcChimney",
+    "type": "house - chimney",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 0,
+    "basis": "counted"
+   },
+   {
+    "class": "IfcFurniture",
+    "type": "house - kitchen",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 0.801,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcRoof",
+    "type": "house - roof",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 0,
+    "basis": "counted"
+   },
+   {
+    "class": "IfcSlab",
+    "type": "house - groundfloor",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 25.75,
+    "volume_m3": 6.438,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcSlab",
+    "type": "house - roof - slab left",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 22.4,
+    "volume_m3": 6.72,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcSlab",
+    "type": "house - roof - slab right",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 31.21,
+    "volume_m3": 9.364,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcSpace",
+    "type": "house - entry hall",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 6.08,
+    "volume_m3": 4.459,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcSpace",
+    "type": "house - living room",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 18.5,
+    "volume_m3": 13.563,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcSpatialZone",
+    "type": "house - gross volume",
+    "count": 1,
+    "length_m": 0,
+    "area_m2": 0,
+    "volume_m3": 143.556,
+    "basis": "shapes"
+   },
+   {
+    "class": "IfcWall",
+    "type": "house - outer wall - house left",
+    "count": 1,
+    "length_m": 6,
+    "area_m2": 21.15,
+    "volume_m3": 4.231,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcWall",
+    "type": "house - outer wall - house right back",
+    "count": 1,
+    "length_m": 4.2,
+    "area_m2": 8.93,
+    "volume_m3": 1.786,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcWall",
+    "type": "house - outer wall - house right front",
+    "count": 1,
+    "length_m": 1.8,
+    "area_m2": 6.35,
+    "volume_m3": 1.269,
+    "basis": "quantity sets"
+   },
+   {
+    "class": "IfcWall",
+    "type": "plumbing wall",
+    "count": 1,
+    "length_m": 3.8,
+    "area_m2": 6.86,
+    "volume_m3": 0.165,
+    "basis": "quantity sets"
+   }
+  ]
+ },
+ "estimate": {
+  "name": "IFC quantities: ifc silly sample scene - project",
+  "currency": "AUD",
+  "basis": {
+   "cost": "Cost level: Australia (national) factors applied (labour 100%, materials 100%, products 100% of Australian prices).",
+   "currency": "Currency: Australian dollars (the price book\u2019s own currency, no conversion).",
+   "tax": "Prices exclude GST; GST at 10% is added at the end.",
+   "book": "Price book: Plotlay indicative price book, Australia 2026, version 2026.10 (2026-10-18)."
+  },
+  "region": "AU",
+  "total": 26961.4,
+  "low": 25530.59,
+  "high": 29261.36,
+  "subtotal": 18794.85,
+  "lines": [
+   {
+    "section": "Carpentry",
+    "desc": "New framed wall, lined both sides and set: Wall, plumbing wall (1 in the model, from quantity sets)",
+    "qty": 6.86,
+    "unit": "m2",
+    "rate": 134.75,
+    "total": 924.39
+   },
+   {
+    "section": "Carpentry",
+    "desc": "Roof framing (trusses and battens): Slab, house - roof - slab left (1 in the model, from quantity sets)",
+    "qty": 22.4,
+    "unit": "m2",
+    "rate": 59.25,
+    "total": 1327.2
+   },
+   {
+    "section": "Carpentry",
+    "desc": "Roof framing (trusses and battens): Slab, house - roof - slab right (1 in the model, from quantity sets)",
+    "qty": 31.21,
+    "unit": "m2",
+    "rate": 59.25,
+    "total": 1849.19
+   },
+   {
+    "section": "Concrete",
+    "desc": "Concrete slab on ground (waffle pod or raft), placed and finished: Slab, house - groundfloor (1 in the model, from quantity sets)",
+    "qty": 25.75,
+    "unit": "m2",
+    "rate": 133.1,
+    "total": 3427.33
+   },
+   {
+    "section": "Masonry",
+    "desc": "New masonry wall: Wall, house - outer wall - house left (1 in the model, from quantity sets)",
+    "qty": 21.15,
+    "unit": "m2",
+    "rate": 196.4,
+    "total": 4153.86
+   },
+   {
+    "section": "Masonry",
+    "desc": "New masonry wall: Wall, house - outer wall - house right back (1 in the model, from quantity sets)",
+    "qty": 8.93,
+    "unit": "m2",
+    "rate": 196.4,
+    "total": 1753.85
+   },
+   {
+    "section": "Masonry",
+    "desc": "New masonry wall: Wall, house - outer wall - house right front (1 in the model, from quantity sets)",
+    "qty": 6.35,
+    "unit": "m2",
+    "rate": 196.4,
+    "total": 1247.14
+   },
+   {
+    "section": "Roofing",
+    "desc": "Metal roof sheeting with sarking and flashings: Slab, house - roof - slab left (1 in the model, from quantity sets)",
+    "qty": 22.4,
+    "unit": "m2",
+    "rate": 76.7,
+    "total": 1718.08
+   },
+   {
+    "section": "Roofing",
+    "desc": "Metal roof sheeting with sarking and flashings: Slab, house - roof - slab right (1 in the model, from quantity sets)",
+    "qty": 31.21,
+    "unit": "m2",
+    "rate": 76.7,
+    "total": 2393.81
+   }
+  ],
+  "not_priced": [
+   {
+    "label": "Building Element Proxy, geo-reference: 1, 0.006 m\u00b3"
+   },
+   {
+    "label": "Building Element Proxy, origin: 1, 1 m\u00b3"
+   },
+   {
+    "label": "Building Element Proxy, sand bedding: 1, 6.346 m\u00b3"
+   },
+   {
+    "label": "Chimney, house - chimney: 1"
+   },
+   {
+    "label": "Furniture, house - kitchen: 1, 0.801 m\u00b3"
+   },
+   {
+    "label": "Roof, house - roof: 1"
+   },
+   {
+    "label": "Spatial Zone, house - gross volume: 1, 143.556 m\u00b3"
+   }
+  ],
+  "disclaimer": "Indicative only. These figures come from typical published prices and estimates for the area, not from quotes: real costs depend on the site, access, the products chosen and the market at the time. Get written quotes from licensed trades before relying on any figure.",
+  "total_text": "$26,961",
+  "low_text": "$25,531",
+  "high_text": "$29,261"
+ },
+ "code": {
+  "line": "NCC housing notes, Class 1 and 10 (INDICATIVE) on 2 rooms and 0 doors and windows of ifc silly sample scene - project: 1 pass, 1 fail, 0 close to the limit, 0 to check by hand.",
+  "counts": {
+   "FAIL": 1,
+   "WARN": 0,
+   "UNKNOWN": 0,
+   "PASS": 1
+  },
+  "rules": [
+   {
+    "status": "FAIL",
+    "title": "living room: Ceiling height of habitable rooms (bedrooms, living, study): 2.4 m",
+    "value": "2,200 mm",
+    "threshold": "\u2265 2,400 mm",
+    "ref": "NCC 2025 Vol Two H4D4; Housing Provisions 10.3.1(1)(a)",
+    "guid": "0xY$LvXaDEswJDk_VU74C_"
+   },
+   {
+    "status": "PASS",
+    "title": "entry hall: Ceiling height of corridors and passageways: 2.1 m",
+    "value": "2,200 mm",
+    "threshold": "\u2265 2,100 mm",
+    "ref": "NCC 2025 Vol Two H4D4; Housing Provisions 10.3.1(1)(c)",
+    "guid": "18QhMtUIXBvQktPHXXxs7H"
+   }
+  ],
+  "disclaimer": "Reference only. Rules are simplified from published sources and may be out of date or incomplete. Verify with the current code and your council, certifier or relevant authority before relying on them."
+ },
+ "roundtrip": {
+  "IFCWALL": {
+   "in": 4,
+   "kept": 4
+  },
+  "IFCSPACE": {
+   "in": 2,
+   "kept": 2
+  },
+  "IFCSLAB": {
+   "in": 1,
+   "kept": 1
+  },
+  "IFCBUILDINGSTOREY": {
+   "in": 1,
+   "kept": 1
+  }
+ },
+ "export": {
+  "bytes": 74985,
+  "map": "#6,#23,729011.601313,9063998.660062,0.,0.999985716,-0.005344951,1.000249425",
+  "crs": [
+   "EPSG:32760",
+   "WGS 84 / UTM zone 60S"
+  ]
+ }
+}
