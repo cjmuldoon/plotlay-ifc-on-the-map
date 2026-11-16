@@ -141,7 +141,7 @@ This repository first ran the same steps on buildingSMART's small "Simple-Scene"
 
 - The model: made by the Institute for Automation and Applied Informatics (IAI) at the Karlsruhe Institute of Technology (KIT), "for unrestricted use" (the full wording is above). Please give that source when you use it.
 - Plotlay's IFC and BCF exports and the drawings are made from that model: keep its source with them. Our part, the IDS file, the reports and the pictures are CC BY 4.0 (`LICENSE-DATA`).
-- The aerial photo under the model in the 3D pictures is Esri's; the base map is OpenStreetMap's (ODbL).
+- The 3D pictures stand on Plotlay's dark map, drawn from OpenStreetMap data (ODbL, tiles Protomaps), over Mapterhorn terrain; the base map is OpenStreetMap's (ODbL).
 - The notebook: MIT (`LICENSE`).
 
 See `NOTICE` for the credits to keep.
